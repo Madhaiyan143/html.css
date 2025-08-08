@@ -1,0 +1,5 @@
+p{
+    background: aqua url(1.jpg);
+    background-size: 100%;
+    background-size: cover;
+}
